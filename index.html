@@ -373,6 +373,44 @@
     .mock-browser-body .field { font-family: Verdana, sans-serif; font-size: 12px; margin-bottom: 8px; }
     .mock-browser-body .link { font-family: Verdana, sans-serif; font-size: 11.5px; color: #c22563; text-decoration: underline; }
 
+    /* SUPPORT GALLERY (Toniflex mockups) */
+    .support-gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 0.9rem; margin-top: 1.25rem; }
+    .mock-card {
+        background: var(--bg-card); border: 1px solid var(--border); border-radius: 10px; overflow: hidden;
+        transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.2s ease;
+    }
+    .mock-card:hover { transform: translateY(-4px); border-color: var(--accent); box-shadow: 0 14px 26px rgba(214,51,108,0.16); }
+    .mock-card figcaption { padding: 0.4rem 0.7rem; background: rgba(214,51,108,0.08); font-size: 0.68rem; color: var(--muted); }
+    .mock-bar { padding: 0.5rem 0.7rem; font-size: 0.72rem; font-weight: 600; color: #fff; }
+    .mock-bar-shopify { background: #1a1a1a; }
+    .mock-bar-sheet { background: #1a7a4a; }
+    .mock-bar-mail { background: #1e3a6e; }
+
+    .mock-shopify-rows { background: #fff; padding: 0.4rem 0.6rem; }
+    .mock-shopify-row {
+        display: flex; align-items: center; gap: 0.4rem;
+        padding: 0.35rem 0; border-bottom: 1px dotted var(--border);
+        font-size: 0.68rem; color: var(--text);
+    }
+    .mock-shopify-row:last-child { border-bottom: none; }
+    .mock-order { font-weight: 700; min-width: 44px; }
+    .mock-pill {
+        background: #f0f0f0; border-radius: 20px; padding: 0.1rem 0.5rem; font-size: 0.62rem; color: #444;
+    }
+
+    .mock-sheet-table { width: 100%; border-collapse: collapse; background: #fff; font-size: 0.66rem; }
+    .mock-sheet-table th {
+        background: #eaf6ef; color: #1a7a4a; text-align: left; padding: 0.3rem 0.5rem; font-size: 0.62rem; text-transform: uppercase; letter-spacing: 0.04em;
+    }
+    .mock-sheet-table td { padding: 0.3rem 0.5rem; border-top: 1px solid #eee; color: var(--text); }
+
+    .redact-inline { background: #cfd6d2; border-radius: 3px; display: inline-block; }
+
+    .mock-mail-rows { background: #fff; padding: 0.6rem; display: flex; flex-direction: column; gap: 0.55rem; }
+    .mock-mail-row { display: flex; gap: 0.5rem; align-items: center; }
+    .redact-bar { display: block; height: 8px; border-radius: 4px; background: linear-gradient(90deg, #e3e3e3, #ececec); }
+    .w1 { width: 32%; } .w2 { width: 52%; } .w3 { width: 20%; }
+
     /* CONTACT */
     .contact-card {
         background: var(--bg-card); border: 1px solid var(--border); border-radius: 16px;
@@ -578,6 +616,7 @@
                     <span class="skill-tag">Transactions</span>
                     <span class="skill-tag">Client Communication</span>
                     <span class="skill-tag">Complaint Resolution</span>
+                    <span class="skill-tag">Email Support</span>
                 </div>
             </div>
             <div class="skill-category">
@@ -587,6 +626,8 @@
                     <span class="skill-tag">Inventory Checks</span>
                     <span class="skill-tag">Order Coordination</span>
                     <span class="skill-tag">Online Store Management</span>
+                    <span class="skill-tag">Shopify Orders</span>
+                    <span class="skill-tag">Refund Processing</span>
                 </div>
             </div>
             <div class="skill-category">
@@ -625,6 +666,50 @@
     <h2 class="section-title">Experience</h2>
     <div class="section-divider"></div>
     <div class="timeline">
+        <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date">Current Role</div>
+            <div class="timeline-title">Customer Support Specialist</div>
+            <div class="timeline-company">Toniflex &middot; Shopify Store</div>
+            <ul class="timeline-list">
+                <li>Monitor order fulfillment and delivery status across a live Shopify store</li>
+                <li>Handle customer refund requests through a tiered offer process, tracking each case from first contact to confirmed resolution</li>
+                <li>Manage the shared support inbox, sorting and responding to purchase and general inquiries</li>
+            </ul>
+            <div class="support-gallery">
+                <figure class="mock-card">
+                    <div class="mock-bar mock-bar-shopify">&#128717; Toniflex &middot; Orders</div>
+                    <div class="mock-shopify-rows">
+                        <div class="mock-shopify-row"><span class="mock-order">#2397</span><span class="mock-pill">Paid</span><span class="mock-pill">Fulfilled</span><span class="redact-inline">&nbsp;&nbsp;&nbsp;&nbsp;</span></div>
+                        <div class="mock-shopify-row"><span class="mock-order">#2396</span><span class="mock-pill">Paid</span><span class="mock-pill">Fulfilled</span><span class="redact-inline">&nbsp;&nbsp;&nbsp;&nbsp;</span></div>
+                        <div class="mock-shopify-row"><span class="mock-order">#2395</span><span class="mock-pill">Paid</span><span class="mock-pill">Fulfilled</span><span class="redact-inline">&nbsp;&nbsp;&nbsp;&nbsp;</span></div>
+                        <div class="mock-shopify-row"><span class="mock-order">#2394</span><span class="mock-pill">Paid</span><span class="mock-pill">Fulfilled</span><span class="redact-inline">&nbsp;&nbsp;&nbsp;&nbsp;</span></div>
+                    </div>
+                    <figcaption>Order fulfillment tracking</figcaption>
+                </figure>
+                <figure class="mock-card">
+                    <div class="mock-bar mock-bar-sheet">&#128202; Refund Tracker</div>
+                    <table class="mock-sheet-table">
+                        <tr><th>Customer</th><th>Status</th><th>Amount</th></tr>
+                        <tr><td class="redact-inline">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td><td>Accepted 50% refund</td><td class="redact-inline">&nbsp;&nbsp;</td></tr>
+                        <tr><td class="redact-inline">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td><td>Accepted 30% refund</td><td class="redact-inline">&nbsp;&nbsp;</td></tr>
+                        <tr><td class="redact-inline">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td><td>Accepted 75% refund</td><td class="redact-inline">&nbsp;&nbsp;</td></tr>
+                        <tr><td class="redact-inline">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td><td>DONE</td><td class="redact-inline">&nbsp;&nbsp;</td></tr>
+                    </table>
+                    <figcaption>Refund negotiation &amp; status log</figcaption>
+                </figure>
+                <figure class="mock-card">
+                    <div class="mock-bar mock-bar-mail">&#9993; toniflex.com Inbox</div>
+                    <div class="mock-mail-rows">
+                        <div class="mock-mail-row"><span class="redact-bar w1"></span><span class="redact-bar w2"></span></div>
+                        <div class="mock-mail-row"><span class="redact-bar w2"></span><span class="redact-bar w1"></span></div>
+                        <div class="mock-mail-row"><span class="redact-bar w1"></span><span class="redact-bar w3"></span></div>
+                        <div class="mock-mail-row"><span class="redact-bar w3"></span><span class="redact-bar w1"></span></div>
+                    </div>
+                    <figcaption>Shared customer support inbox</figcaption>
+                </figure>
+            </div>
+        </div>
         <div class="timeline-item">
             <div class="timeline-dot"></div>
             <div class="timeline-date">6 Months</div>
