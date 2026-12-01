@@ -71,6 +71,28 @@
             radial-gradient(ellipse 700px 500px at 50% 0%, var(--accent-soft) 0%, transparent 65%),
             linear-gradient(180deg, #ffffff 0%, var(--bg-alt) 100%);
     }
+    .bg-blob {
+        position: absolute; border-radius: 50%; filter: blur(70px);
+        opacity: 0.55; pointer-events: none; z-index: 0;
+    }
+    .bg-blob-1 {
+        width: 420px; height: 420px; top: -120px; left: -100px;
+        background: radial-gradient(circle, rgba(156,43,78,0.16), transparent 70%);
+        animation: blob-drift-1 22s ease-in-out infinite;
+    }
+    .bg-blob-2 {
+        width: 480px; height: 480px; top: 10%; right: -160px;
+        background: radial-gradient(circle, rgba(156,43,78,0.12), transparent 70%);
+        animation: blob-drift-2 26s ease-in-out infinite;
+    }
+    @keyframes blob-drift-1 {
+        0%, 100% { transform: translate(0, 0) scale(1); }
+        50% { transform: translate(60px, 50px) scale(1.15); }
+    }
+    @keyframes blob-drift-2 {
+        0%, 100% { transform: translate(0, 0) scale(1); }
+        50% { transform: translate(-50px, 40px) scale(1.1); }
+    }
     .hero > div:first-child {
         animation: hero-enter 0.8s cubic-bezier(0.16,1,0.3,1) forwards;
         opacity: 0; transform: translateY(20px);
@@ -316,7 +338,11 @@
         border: 1px solid var(--border); border-radius: 16px;
         padding: 3.5rem 2rem; text-align: center;
         box-shadow: 0 1px 2px rgba(16,24,40,0.04), 0 10px 30px rgba(16,24,40,0.06);
+        position: relative; overflow: hidden;
     }
+    .contact-card > * { position: relative; z-index: 1; }
+    .contact-card .bg-blob-1 { width: 300px; height: 300px; top: -80px; left: -60px; animation-duration: 20s; }
+    .contact-card .bg-blob-2 { width: 300px; height: 300px; top: auto; bottom: -100px; right: -80px; animation-duration: 24s; }
     .contact-card h2 { font-size: 1.9rem; font-weight: 700; margin-bottom: 0.75rem; }
     .contact-card p { color: var(--muted); max-width: 480px; margin: 0 auto 2.5rem; }
     .contact-links { display: flex; gap: 1.5rem; justify-content: center; flex-wrap: wrap; margin-bottom: 2.5rem; }
@@ -360,7 +386,7 @@
     }
 
     @media (prefers-reduced-motion: reduce) {
-        .hero > div:first-child, .section-divider, .reveal, .skill-tag { animation: none !important; transition: none !important; opacity: 1 !important; transform: none !important; }
+        .hero > div:first-child, .section-divider, .reveal, .skill-tag, .bg-blob { animation: none !important; transition: none !important; opacity: 1 !important; transform: none !important; }
     }
 </style>
 </head>
@@ -388,6 +414,8 @@
 </nav>
 
 <div class="hero">
+    <div class="bg-blob bg-blob-1"></div>
+    <div class="bg-blob bg-blob-2"></div>
     <div>
         <div class="hero-photo">
             <img src="images/profile.jpg" alt="Marjorie Flores">
@@ -782,6 +810,8 @@
 
 <section id="contact" class="reveal">
     <div class="contact-card">
+        <div class="bg-blob bg-blob-1"></div>
+        <div class="bg-blob bg-blob-2"></div>
         <div class="section-label">Get In Touch</div>
         <h2>Let's Work Together</h2>
         <p>Available for remote Virtual Assistant work. Reach out by email or phone and I'll get back to you promptly.</p>
