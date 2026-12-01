@@ -338,6 +338,8 @@
     .tl-photo:hover { transform: translateY(-4px); box-shadow: 0 16px 30px rgba(214,51,108,0.2); }
     .tl-photo img { display: block; width: 260px; max-width: 100%; height: auto; }
     .tl-photo figcaption { padding: 0.4rem 0.75rem; background: rgba(214,51,108,0.08); font-size: 0.72rem; color: var(--muted); }
+    .tl-photo-grid { display: flex; flex-wrap: wrap; gap: 1rem; margin-top: 1rem; }
+    .tl-photo-grid .tl-photo { margin-top: 0; }
 
     /* PROJECTS */
     .project-card {
@@ -751,6 +753,28 @@
             <ul class="timeline-list">
                 <li>Uploaded and maintained product listings and ad creatives</li>
             </ul>
+            <div class="tl-photo-grid">
+                <figure class="tl-photo" onclick="openLightbox(this.querySelector('img'))">
+                    <img src="images/shopify-products-1.jpg" alt="Shopify product catalog showing crochet pattern listings">
+                    <figcaption>Shopify product catalog management</figcaption>
+                </figure>
+                <figure class="tl-photo" onclick="openLightbox(this.querySelector('img'))">
+                    <img src="images/shopify-products-2.jpg" alt="Shopify product catalog showing additional crochet pattern listings">
+                    <figcaption>Product listing uploads</figcaption>
+                </figure>
+                <figure class="tl-photo" onclick="openLightbox(this.querySelector('img'))">
+                    <img src="images/shopify-products-3.jpg" alt="Shopify product catalog showing sewing pattern listings">
+                    <figcaption>Sewing pattern catalog uploads</figcaption>
+                </figure>
+                <figure class="tl-photo" onclick="openLightbox(this.querySelector('img'))">
+                    <img src="images/shopify-products-4.jpg" alt="Shopify product catalog showing clothing sewing pattern listings">
+                    <figcaption>Clothing pattern catalog uploads</figcaption>
+                </figure>
+                <figure class="tl-photo" onclick="openLightbox(this.querySelector('img'))">
+                    <img src="images/meta-ads-manager.jpg" alt="Meta Ads Manager confirmation showing 100 ads created across 10 ad sets">
+                    <figcaption>Meta Ads Manager &mdash; bulk ad creation</figcaption>
+                </figure>
+            </div>
         </div>
         <div class="timeline-item">
             <div class="timeline-dot"></div>
